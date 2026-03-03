@@ -1,0 +1,80 @@
+/* Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    background-image: url(images/back.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Box */
+.content-box {
+    background-color: white;
+    border: 3px solid #00bcd4;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.content-box h2 {
+    text-align: center;
+    color: #00bcd4;
+    margin-bottom: 30px;
+}
+
+/* Text & list */
+.content-box p, .content-box ul, .content-box li {
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Text input */
+.text-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #00bcd4;
+    margin-bottom: 15px;
+}
+textarea{
+    width: 100%;
+}
+/* Buttons */
+button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 35px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #00bcd4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.story {
+    text-indent: 40px;   /* parang tab sa unang linya */
+    line-height: 1.6;
+}
+button:hover {
+    background-color: #0097a7;
+}
+.boook {
+    display: block;          /* para maging block-level element at ma-center */
+    max-width: 100%;         /* hindi hihigit sa lapad ng div */
+    height: auto;            /* para ma-preserve ang aspect ratio */
+    margin: 20px auto;       /* auto para ma-center sa div at may top/bottom space */
+    border-radius: 10px;     /* optional, para medyo maganda ang edges */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* optional, para may depth */
+}
